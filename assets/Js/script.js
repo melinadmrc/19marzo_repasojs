@@ -26,3 +26,5 @@ btnLuz.addEventListener("click", ()=> {
   }
 });
 console.log ("Funcionaaaaaaa 2")
+
+// 3. 
