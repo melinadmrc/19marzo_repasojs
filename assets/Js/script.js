@@ -39,6 +39,10 @@ const listaCompra = document.getElementById("listaCompra");
 const textoEspejo = document.getElementById("textoEspejo");
 const resultadoEspejo = document.getElementById("resultadoEspejo");
 
+// variables  10
+const miFormulario = document.getElementById("miFormulario");
+const campo1 = document.getElementById("campo1");
+const campo2 = document.getElementById("campo2");
 
 
 
@@ -116,7 +120,6 @@ btnAnadir.addEventListener("click", function () {
   listaCompra.appendChild(nuevoLi);
   producto.value = "";
 });
-console.log ("Funcionaaaaaaa lista compra")
 
 // 9. Espejo del texto
 textoEspejo.addEventListener("input", function () {
@@ -125,5 +128,14 @@ textoEspejo.addEventListener("input", function () {
 console.log ("Funcionaaaaaaa espejito")
 
 
+// 10.  Alerta de formulario
+miFormulario.addEventListener("submit", function (event) {
 
+  if (campo1.value === "" || campo2.value === "") {
+    event.preventDefault();
+    alert("¡Rellena todo!");
+  }
+
+});
+console.log ("Funcionaaaaaaa rellena")
 
