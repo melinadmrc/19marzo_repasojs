@@ -10,3 +10,10 @@
 #textoGrande {
   font-size: 16px;
 }
+
+
+#imagen {
+  width: 200px;
+  display: block;
+  margin-bottom: 10px;
+}

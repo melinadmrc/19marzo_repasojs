@@ -26,6 +26,13 @@ const imagen = document.getElementById("imagen");
 const btnImagen = document.getElementById("btnImagen");
 
 // variables  7
+const password = document.getElementById("password");
+const btnValidar = document.getElementById("btnValidar");
+const mensajePassword = document.getElementById("mensajePassword");
+
+
+// variables  8
+
 
 
 
@@ -83,21 +90,29 @@ btnAzul.addEventListener("click", function () {
   document.body.style.backgroundColor = "blue";
 });
 
-
 // 6. Desaparece y reaparece
-let visible = true;
-
 btnImagen.addEventListener("click", function () {
-  if (visible === true) {
-    imagen.style.display = "none";
-    visible = false;
-  } else {
-    imagen.style.display = "block";
-    visible = true;
-  }
+  imagen.style.display = imagen.style.display === "none" ? "block" : "none";
 });
 console.log ("Funcionaaaaaaa 6")
 
+// 7. Validar password
+btnValidar.addEventListener("click", function () {
 
-// 7. 
+  const esValida = password.value.length >= 8;
+
+  mensajePassword.textContent = esValida ? "¡Perfecto!" : "¡Demasiado corta!";
+  mensajePassword.style.color = esValida ? "green" : "red";
+
+});
+console.log ("Funcionaaaaaaa 7")
+
+
+
+// 8. Lista de la compra
+
+
+
+
+
 
