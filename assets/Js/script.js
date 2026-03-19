@@ -16,6 +16,18 @@ const btnDisminuir = document.getElementById("btnDisminuir");
 const contador = document.getElementById("contador");
 const btnContador = document.getElementById("btnContador");
 
+// variables  5
+const btnRojo = document.getElementById("btnRojo");
+const btnVerde = document.getElementById("btnVerde");
+const btnAzul = document.getElementById("btnAzul");
+
+// variables  6
+const imagen = document.getElementById("imagen");
+const btnImagen = document.getElementById("btnImagen");
+
+// variables  7
+
+
 
 
 
@@ -23,7 +35,6 @@ const btnContador = document.getElementById("btnContador");
 btnSaludar.addEventListener("click", ()=> {
   mensajeSaludo.textContent = "¡Hola, " + nombre.value + "!";
 });
-console.log ("Funcionaaaaaaa 1")
 
 // 2. Interruptor
 let encendida = false;
@@ -37,7 +48,6 @@ btnLuz.addEventListener("click", ()=> {
     encendida = false;
   }
 });
-console.log ("Funcionaaaaaaa 2")
 
 // 3. que grande
 let tamañoTexto = 16;
@@ -51,7 +61,6 @@ btnDisminuir.addEventListener("click", function () {
   tamañoTexto = tamañoTexto - 2;
   textoGrande.style.fontSize = tamañoTexto + "px";
 });
-console.log ("Funcionaaaaaaa 3")
 
 // 4. Contador de clicks
 let numero = 0;
@@ -60,4 +69,35 @@ btnContador.addEventListener("click", function () {
   numero = numero + 1;
   contador.innerText = numero;
 });
-console.log ("Funcionaaaaaaa 4")
+
+// 5. Camelón
+btnRojo.addEventListener("click", function () {
+  document.body.style.backgroundColor = "red";
+});
+
+btnVerde.addEventListener("click", function () {
+  document.body.style.backgroundColor = "green";
+});
+
+btnAzul.addEventListener("click", function () {
+  document.body.style.backgroundColor = "blue";
+});
+
+
+// 6. Desaparece y reaparece
+let visible = true;
+
+btnImagen.addEventListener("click", function () {
+  if (visible === true) {
+    imagen.style.display = "none";
+    visible = false;
+  } else {
+    imagen.style.display = "block";
+    visible = true;
+  }
+});
+console.log ("Funcionaaaaaaa 6")
+
+
+// 7. 
+
