@@ -30,9 +30,14 @@ const password = document.getElementById("password");
 const btnValidar = document.getElementById("btnValidar");
 const mensajePassword = document.getElementById("mensajePassword");
 
-
 // variables  8
+const producto = document.getElementById("producto");
+const btnAnadir = document.getElementById("btnAnadir");
+const listaCompra = document.getElementById("listaCompra");
 
+// variables  9
+const textoEspejo = document.getElementById("textoEspejo");
+const resultadoEspejo = document.getElementById("resultadoEspejo");
 
 
 
@@ -94,7 +99,6 @@ btnAzul.addEventListener("click", function () {
 btnImagen.addEventListener("click", function () {
   imagen.style.display = imagen.style.display === "none" ? "block" : "none";
 });
-console.log ("Funcionaaaaaaa 6")
 
 // 7. Validar password
 btnValidar.addEventListener("click", function () {
@@ -103,15 +107,22 @@ btnValidar.addEventListener("click", function () {
 
   mensajePassword.textContent = esValida ? "¡Perfecto!" : "¡Demasiado corta!";
   mensajePassword.style.color = esValida ? "green" : "red";
-
 });
-console.log ("Funcionaaaaaaa 7")
-
-
 
 // 8. Lista de la compra
+btnAnadir.addEventListener("click", function () {
+  const nuevoLi = document.createElement("li");
+  nuevoLi.textContent = producto.value;
+  listaCompra.appendChild(nuevoLi);
+  producto.value = "";
+});
+console.log ("Funcionaaaaaaa lista compra")
 
-
+// 9. Espejo del texto
+textoEspejo.addEventListener("input", function () {
+  resultadoEspejo.textContent = textoEspejo.value;
+});
+console.log ("Funcionaaaaaaa espejito")
 
 
 
